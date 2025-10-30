@@ -10,10 +10,12 @@ const listBooks = async() => {
         <td class='centered'>${books.title}</td>
         </tr>`
     });
-    //document.getElementById("tableBody_Books").innerHTML= tableBook;
-    tableBody_Books.innerHTML= tableBook;
+    document.getElementById("tableBody_Books").innerHTML= tableBook;
+
 
 }
 window.addEventListener("load",function (){
     listBooks();
 });
+
+
